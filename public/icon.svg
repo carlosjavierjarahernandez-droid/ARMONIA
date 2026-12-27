@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#1E4D7B"/>
+  <!-- Subtle horizontal staff lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="6">
+    <line x1="72" y1="186" x2="440" y2="186"/>
+    <line x1="72" y1="226" x2="440" y2="226"/>
+    <line x1="72" y1="266" x2="440" y2="266"/>
+    <line x1="72" y1="306" x2="440" y2="306"/>
+    <line x1="72" y1="346" x2="440" y2="346"/>
+  </g>
+  <!-- Crisp beamed eighth-note mark -->
+  <g fill="#FFFFFF">
+    <!-- Left note head -->
+    <ellipse cx="182" cy="340" rx="44" ry="32" transform="rotate(-18 182 340)"/>
+    <!-- Right note head -->
+    <ellipse cx="326" cy="306" rx="44" ry="32" transform="rotate(-18 326 306)"/>
+    <!-- Left stem -->
+    <rect x="210" y="156" width="18" height="184" rx="4"/>
+    <!-- Right stem -->
+    <rect x="354" y="122" width="18" height="184" rx="4"/>
+    <!-- Top beam -->
+    <polygon points="210,148 372,110 372,146 210,184"/>
+  </g>
+</svg>

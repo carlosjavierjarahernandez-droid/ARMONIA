@@ -1,0 +1,8 @@
+{
+  "name": "Armonía — Teoría Musical Tonal",
+  "description": "Estudio interactivo de teoría musical tonal: círculo de quintas, escalas, acordes diatónicos, pentagrama, cadencias y entrenamiento auditivo con audio en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
